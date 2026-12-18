@@ -3,6 +3,6 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-    site: "https://ValeriaTang.github.io",
-    base: "portfolio.github.io",
+    site: "https://valeriatang.github.io",
+    base: "/portfolio",
 });
