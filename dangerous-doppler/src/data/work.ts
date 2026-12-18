@@ -27,7 +27,7 @@ export const works = [
     finish: "2026-11",
     description: "Astroを使用した軽量シングルページに見せかけたマルチページのポートフォリオサイト。",
     tags: ["Astro"],
-    href: "https://github.com/ValeriaTang/portfolio.github.io",
+    href: "https://github.com/ValeriaTang/portfolio",
     image1: `${base}/images/portfolio.png`
   },
   {
