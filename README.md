@@ -32,7 +32,3 @@ dangerous-doppler/
 │   └── styles/global.css    # テーマ変数（--btn-bg / --accent など）
 └── package.json
 ```
-
-## デモ
-
-https://valeriatang.github.io/portfolio/
